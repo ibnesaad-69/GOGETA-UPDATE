@@ -1,0 +1,103 @@
+.rm /scrips/cmds/sing.js /scrips/cmds/file2.js /scrips/cmds/another_file.js
+❌ | Failed to load (215) command
+ ❗ 0admin => Error: Function onStart is missing!
+ ❗ 0out => Error: Function onStart is missing!
+ ❗ Bio => Error: Function onStart is missing!
+ ❗ Create-ai => Error: Function onStart is missing!
+ ❗ Create => Error: Function onStart is missing!
+ ❗ Google => Error: Function onStart is missing!
+ ❗ Islam => Error: Function onStart is missing!
+ ❗ Obama => Error: Function onStart is missing!
+ ❗ Offbot => Error: Function onStart is missing!
+ ❗ Playstor => Error: Function onStart is missing!
+ ❗ Rank => Error: Function onStart is missing!
+ ❗ Rushi => Error: Function onStart is missing!
+ ❗ Timkiem => Error: Function onStart is missing!
+ ❗ Trump => Error: Function onStart is missing!
+ ❗ Work-beta => Error: Function onStart is missing!
+ ❗ adbot => Error: Function onStart is missing!
+ ❗ add => Error: Function onStart is missing!
+ ❗ adden => Error: Function onStart is missing!
+ ❗ ai => Error: Function onStart is missing!
+ ❗ ajan-time => Error: Function onStart is missing!
+ ❗ allah => Error: Function onStart is missing!
+ ❗ allbox => Error: Function onStart is missing!
+ ❗ alllin => Error: Function onStart is missing!
+ ❗ antijoin => Error: Function onStart is missing!
+ ❗ approve => Error: ENOENT: no such file or directory, open '/app/scripts/cmds/ullash/approvedThreads.json'
+ ❗ appstate => Error: Function onStart is missing!
+ ❗ artifay => Error: Function onStart is missing!
+ ❗ auto => Error: Function onStart is missing!
+ ❗ autoban => Error: Function onStart is missing!
+ ❗ automention => Error: Function onStart is missing!
+ ❗ autoreact => Error: Function onStart is missing!
+ ❗ autotime => Error: Function onStart is missing!
+ ❗ avt => Error: Function onStart is missing!
+ ❗ baby => Error: Function onStart is missing!
+ ❗ bannedlist => Error: Function onStart is missing!
+ ❗ banner => Error: Function onStart is missing!
+ ❗ banner2 => Error: Function onStart is missing!
+ ❗ banner3 => Error: Function onStart is missing!
+ ❗ bf => Error: Function onStart is missing!
+ ❗ bigtext => Error: Function onStart is missing!
+ ❗ board => Error: Function onStart is missing!
+ ❗ bot => TypeError: Cannot read properties of undefined (reading 'fs-extra')
+ ❗ botban => Error: Function onStart is missing!
+ ❗ botinfo => Error: Function onStart is missing!
+ ❗ boypp => Error: Function onStart is missing!
+ ❗ bro => Error: Function onStart is missing!
+ ❗ by => Error: Function onStart is missing!
+ ❗ catsay => Error: Function onStart is missing!
+ ❗ cbto => Error: Function onStart is missing!
+ ❗ choose => Error: Function onStart is missing!
+ ❗ clearcache => Error: Function onStart is missing!
+ ❗ cmdinstall => Error: Function onStart is missing!
+ ❗ color => Error: Function onStart is missing!
+ ❗ config => Error: Cannot find module '../../appstate.json'
+Require stack:
+- /app/scripts/cmds/config.js
+- /app/scripts/cmds/cmd.js
+- /app/scripts/cmds/cmd.js
+- /app/bot/login/loadScripts.js
+- /app/bot/login/login.js
+- /app/Goat.js
+ ❗ console => Error: Function onStart is missing!
+ ❗ couple => Error: Function onStart is missing!
+ ❗ coupledp => Error: Function onStart is missing!
+ ❗ cpt => Error: Function onStart is missing!
+ ❗ date => Error: Function onStart is missing!
+ ❗ date2 => Error: Function onStart is missing!
+ ❗ delete => Error: Function onStart is missing!
+ ❗ delmsg => Error: Function onStart is missing!
+ ❗ diya => Error: options.uri is a required argument
+ ❗ download => Error: Function onStart is missing!
+ ❗ doya => Error: options.uri is a required argument
+ ❗ drake => Error: Function onStart is missing!
+ ❗ editpic => Error: Function onStart is missing!
+ ❗ elon => Error: Function onStart is missing!
+ ❗ emoji => Error: Function onStart is missing!
+ ❗ enrile => Error: Function onStart is missing!
+ ❗ fact => Error: Function onStart is missing!
+ ❗ fact2 => Error: Function onStart is missing!
+ ❗ family => Error: Function onStart is missing!
+ ❗ fbget => Error: Function onStart is missing!
+ ❗ fbpost => Error: Function onStart is missing!
+ ❗ fbpostv2 => Error: Function onStart is missing!
+ ❗ files => Error: Function onStart is missing!
+ ❗ fire => Error: Function onStart is missing!
+ ❗ fish => Error: Function onStart is missing!
+ ❗ flop => Error: Function onStart is missing!
+ ❗ fp => Error: Function onStart is missing!
+ ❗ fyoutoo => Error: Function onStart is missing!
+ ❗ getlink => Error: Function onStart is missing!
+ ❗ gf => Error: Function onStart is missing!
+ ❗ gitlink => Error: Function onStart is missing!
+ ❗ give => Error: Function onStart is missing!
+ ❗ giveaway => Error: Function onStart is missing!
+ ❗ goatstor => SyntaxError: Unexpected token '{'
+ ❗ gojol => Error: Function onStart is missing!
+ ❗ groupadmin => Error: Function onStart is missing!
+ ❗ groupemoji => Error: Function onStart is missing!
+ ❗ groupimage => Error: Function onStart is missing!
+ ❗ groupname => Error: Function onStart is missing!
+ ❗ hd => Error: Func
